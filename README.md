@@ -103,8 +103,7 @@ overlap, one flattened blob per LCD): **14/25 = 0.560**. The failures
 weren't noise; they tracked chunk count per LCD almost perfectly (1
 chunk/LCD = 0% pass, 4+ chunks/LCD = 100% pass).
 
-Diagnosis chain (full detail, including a wrong turn that was caught and
-corrected mid-session, in [`INTERVIEW_NOTES.md`](./INTERVIEW_NOTES.md)):
+Diagnosis chain:
 
 1. Every LCD opens with a near-identical, generic "reasonable and
    necessary" preamble — not LCD-specific content.
@@ -384,7 +383,6 @@ natural next step before calling this fully closed.
 | `hallucination_check.py` | Checks whether generated answers are grounded in retrieved text |
 | `run_eval.py` | Precision@5 eval runner |
 | `data/eval/eval_set.jsonl` | 25 hand-written eval questions, each mapped to an expected source LCD |
-| `INTERVIEW_NOTES.md` | Full diagnostic detail behind the chunking rebuild |
 | `agent_wraps_retrieve.py` | B.2 — tool wrap (`retrieve_tool`) around `rag_pipeline.retrieve()` |
 | `orchestrator_graph.py` | B.3/B.4 — `StateGraph` orchestrator, scope-routing system prompt, observability logging, 15-query B.4 test set |
 | `B4_test_log.xlsx` | B.4 — 15-query test log (query / group / bucket / routing correct? / caveat verbatim? / closed cleanly? / notes) |
